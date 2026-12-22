@@ -1,0 +1,14 @@
+{
+  "name": "WASLA – Finn ditt fellesskap",
+  "short_name": "WASLA",
+  "description": "Verifiserte vennskap og aktiviteter for muslimer i Norge",
+  "lang": "nb",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B3028",
+  "theme_color": "#0B3028",
+  "icons": [
+    { "src": "/icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
